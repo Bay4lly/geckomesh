@@ -100,8 +100,9 @@ public class PolyMeshConverter {
         }
 
         GeoQuad[] quadsArray = quads.toArray(new GeoQuad[0]);
-        // Set size to (1, 1, 1) to bypass flat-cube normal inversion in RenderUtils.fixInvertedFlatCube
-        return new GeoCube(quadsArray, Vec3.ZERO, Vec3.ZERO, new Vec3(1, 1, 1), 0.0, false);
+        
+        // Sürümler arası uyumluluk için Vec3.ZERO yerine yeni Vec3 nesneleri oluşturuldu
+        return new GeoCube(quadsArray, new Vec3(0, 0, 0), new Vec3(0, 0, 0), new Vec3(1, 1, 1), 0.0, false);
     }
 
     public static Direction getClosestDirection(float x, float y, float z) {

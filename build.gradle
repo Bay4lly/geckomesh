@@ -1,0 +1,24 @@
+plugins {
+    id 'fabric-loom' version '1.9-SNAPSHOT' apply(false)
+    id 'net.neoforged.moddev.legacyforge' version '2.0.141' apply(false)
+    id 'net.neoforged.moddev' version '2.0.141' apply(false)
+}
+
+tasks.register('buildJars', Copy) {
+    group = 'build'
+    description = 'Assembles and copies release jars from all platforms to release-jars folder.'
+    
+    dependsOn ':fabric:build', ':forge:build', ':neoforge:build'
+    
+    from(project(':fabric').layout.buildDirectory.dir("libs")) {
+        exclude "*-dev.jar", "*-local.jar", "*-sources.jar", "*-javadoc.jar"
+    }
+    from(project(':forge').layout.buildDirectory.dir("libs")) {
+        exclude "*-dev.jar", "*-local.jar", "*-sources.jar", "*-javadoc.jar"
+    }
+    from(project(':neoforge').layout.buildDirectory.dir("libs")) {
+        exclude "*-dev.jar", "*-local.jar", "*-sources.jar", "*-javadoc.jar"
+    }
+    
+    into layout.projectDirectory.dir("release-jars")
+}

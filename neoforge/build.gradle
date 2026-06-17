@@ -1,0 +1,78 @@
+plugins {
+    id 'multiloader-loader'
+    id 'net.neoforged.moddev'
+}
+
+dependencies {
+    components {
+        withModule('net.neoforged:neoforge') {
+            allVariants {
+                withCapabilities {
+                    addCapability('net.neoforged', 'neoforge-moddev-bundle', id.version)
+                    addCapability('net.neoforged', 'neoforge-dependencies', id.version)
+                }
+            }
+        }
+        
+        def targetModules = [
+            'com.mojang:authlib',
+            'com.mojang:datafixerupper',
+            'com.mojang:logging',
+            'com.mojang:text2speech',
+            'net.neoforged:coremods'
+        ]
+        targetModules.each { moduleName ->
+            withModule(moduleName) {
+                addVariant('sources') {
+                    attributes {
+                        attribute(Category.CATEGORY_ATTRIBUTE, objects.named(Category, Category.DOCUMENTATION))
+                        attribute(DocsType.DOCS_TYPE_ATTRIBUTE, objects.named(DocsType, DocsType.SOURCES))
+                    }
+                }
+            }
+        }
+    }
+}
+
+neoForge {
+    version = "${neoforge_version}"
+
+    validateAccessTransformers = true
+
+    def at = project(':common').file('src/main/resources/META-INF/accesstransformer.cfg')
+    if (at.exists()) {
+        accessTransformers = ["src/main/resources/META-INF/accesstransformer.cfg"]
+    }
+    runs {
+        client {
+            client()
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
+
+dependencies {
+    compileOnly project(":common")
+    annotationProcessor("org.spongepowered:mixin:0.8.5-SNAPSHOT:processor")
+    implementation "software.bernie.geckolib:geckolib-neoforge-1.20.4:4.4.4"
+}
+
+jar {
+    manifest.attributes([
+            "MixinConfigs": "${mod_id}.mixins.json,${mod_id}.neoforge.mixins.json"
+    ])
+}

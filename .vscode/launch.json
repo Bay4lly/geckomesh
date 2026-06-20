@@ -12,15 +12,15 @@
       "projectName": "forge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\build\\moddev\\clientRunProgramArgs.txt"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/forge/build/moddev/clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dgeckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\bin\\main"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/forge/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dgeckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/forge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\forge\\run",
+      "cwd": "${workspaceFolder}/forge/run",
       "env": {
-        "MOD_CLASSES": "geckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\bin\\main"
+        "MOD_CLASSES": "geckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/forge/bin/main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -36,15 +36,15 @@
       "projectName": "forge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\build\\moddev\\dataRunProgramArgs.txt"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/forge/build/moddev/dataRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dgeckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\bin\\main"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/forge/build/moddev/dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dgeckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/forge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\forge\\run",
+      "cwd": "${workspaceFolder}/forge/run",
       "env": {
-        "MOD_CLASSES": "geckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\bin\\main"
+        "MOD_CLASSES": "geckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/forge/bin/main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -60,15 +60,15 @@
       "projectName": "forge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\build\\moddev\\serverRunProgramArgs.txt"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/forge/build/moddev/serverRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dgeckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\bin\\main"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/forge/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dgeckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/forge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\forge\\run",
+      "cwd": "${workspaceFolder}/forge/run",
       "env": {
-        "MOD_CLASSES": "geckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\forge\\bin\\main"
+        "MOD_CLASSES": "geckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/forge/bin/main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -84,15 +84,15 @@
       "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\build\\moddev\\clientRunProgramArgs.txt"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/build/moddev/clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dgeckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\bin\\main"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/build/moddev/clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dgeckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\neoforge\\run",
+      "cwd": "${workspaceFolder}/neoforge/run",
       "env": {
-        "MOD_CLASSES": "geckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\bin\\main"
+        "MOD_CLASSES": "geckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/bin/main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -108,15 +108,15 @@
       "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\build\\moddev\\dataRunProgramArgs.txt"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/build/moddev/dataRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dgeckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\bin\\main"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/build/moddev/dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dgeckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\neoforge\\run",
+      "cwd": "${workspaceFolder}/neoforge/run",
       "env": {
-        "MOD_CLASSES": "geckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\bin\\main"
+        "MOD_CLASSES": "geckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/bin/main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -132,15 +132,15 @@
       "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\build\\moddev\\serverRunProgramArgs.txt"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/build/moddev/serverRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dgeckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\bin\\main"
+        "@/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/build/moddev/serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dgeckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/bin/main"
       ],
-      "cwd": "${workspaceFolder}\\neoforge\\run",
+      "cwd": "${workspaceFolder}/neoforge/run",
       "env": {
-        "MOD_CLASSES": "geckomesh%%C:\\Users\\Bay4lly\\Downloads\\MultiLoader-Template-1.20.1\\MultiLoader-Template-1.20.1\\neoforge\\bin\\main"
+        "MOD_CLASSES": "geckomesh%%/home/bay4lly/Belgeler/GitHub/geckomesh/neoforge/bin/main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
